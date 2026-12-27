@@ -1,4 +1,3 @@
-<!--made by owaiso-->
 
 document.querySelector("#form").addEventListener('submit',(e)=>{
 
