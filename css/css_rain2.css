@@ -1,0 +1,160 @@
+    body{
+      margin: 0;
+      background-color: black;
+        transition: all 0s;
+    }
+    canvas{
+      margin: 0;
+      position: fixed;
+
+    }
+
+
+        form::before{
+                      mix-blend-mode: soft-light;
+
+        content:"";
+  position: absolute;
+  inset: -5px;
+          border-radius: 25px;
+  z-index: -1;
+        filter: blur(10px);
+      background: linear-gradient(rgba(30, 30, 30, 0.4), rgba(0, 0, 0, 0.5)) , linear-gradient(45deg, rgba(255,0,0,1) 0%, rgba(255,151,0,1) 16%, rgba(255,254,0,1) 32%, rgba(80,255,0,1) 43%, rgba(0,255,160,1) 50%, rgba(0,255,246,1) 57%, rgba(0,179,255,1) 65%, rgba(14,0,255,1) 77%, rgba(139,0,255,1) 85%, rgba(255,0,247,1) 91%, rgba(255,0,0,1) 96%);
+        animation:none,gradient linear infinite;
+          animation-duration: 0s, 5s;
+	background-size: 100% 100%,200% 200%;
+          background-repeat: repeat,repeat;
+          transition: all 1s;
+        }
+    form:hover::before{
+	background-size: 100% 100%,50% 50%;
+
+    }
+
+    form{
+                              mix-blend-mode: hard-light;
+
+	background-color: rgba(100, 100, 100, 1);
+      position: absolute;
+      z-index: 1;
+      backdrop-filter: brightness(300%) blur(20px) ;
+      border-radius: 25px;
+      top:50%;
+      left:50%;
+      transform: translate(-50%,-50%);
+            padding: 30px 300px 30px 300px;
+    }
+
+input{
+          mix-blend-mode: hard-light;
+
+	background-color: transparent;
+font-size: 20px;
+      position: absolute;
+      border-radius: 25px;
+      top:50%;
+      left:50%;
+      transform: translate(-50%,-50%);
+  width: 600px;
+  height: 60px;
+    padding: 30px;
+    border:0;outline:none;
+  color: white;
+
+  text-shadow:  black 0 0 1px,black 0 0 3px,white 0 0 3px;
+
+    }
+input:focus {outline:rgba(255, 255, 255, 0.25) solid 1px;!important;}
+::placeholder {
+  color: white;
+  opacity: .75; /* Firefox */
+}
+
+
+.link:after{
+
+    margin: 0;
+    content:"";
+  position: absolute;
+
+    background-repeat: no-repeat;
+        z-index: 2;
+padding: 30px;
+    transform: translate(-50%,-50%);
+    background-image:url("https://www.google.com/s2/favicons?sz=64&domain_url=youtube.com ");
+    background-size: 50%;
+    background-position: 50%;
+            opacity: 1;
+filter:blur(0px);
+}
+
+.link:before{
+                opacity: 1;
+
+            content:"";
+  position: absolute;
+  inset: -5px;
+          border-radius: 25px;
+  z-index: -1;
+        filter: blur(10px);
+
+      background: linear-gradient(rgba(50, 50, 50, .4), rgba(30, 30, 30, .6)) , repeating-linear-gradient(45deg, rgba(255,0,0,1) 0%, rgba(255,151,0,1) 4.54%, rgba(255,254,0,1) 9.08%, rgba(80,255,0,1) 13.6%, rgba(0,255,160,1) 18.16%, rgba(0,255,246,1) 22.5%, rgba(0,179,255,1) 27.4%, rgba(14,0,255,1) 31.8%, rgba(139,0,255,1) 36.32%, rgba(255,0,247,1) 40.86%, rgba(255,0,0,1) 50%);
+        animation:none,gradient linear infinite;
+          animation-duration: 0s, 12s;
+
+	background-size: 100% 100%,400% 400%;
+          background-repeat: repeat, repeat;
+          transition: background 3s ease;
+      padding: 30px;
+animation-delay: var(--animedelay);
+
+}
+.link:hover:before{
+
+            filter: blur(7.5px);
+
+    	background-size: 1000% 1000%, 400% 400%;
+}
+
+.link{
+    position: relative;
+  padding: 30px;
+  border-radius: 100%;
+    margin: 10px;
+
+    background-color: white;
+transition: all .5s;
+    z-index: 1;
+}
+.link:hover{
+
+      filter: brightness(110%);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+
+}
+.flex{
+        mix-blend-mode: hard-light;
+
+    align-items: flex-start;
+    position: absolute;
+  z-index: 1;
+        top:62.5%;
+display: flex;
+      left:50%;
+    width: 240px;
+    flex-wrap: wrap;
+      transform: translate(-50%,-50%);
+justify-content: center;
+    height: 150px;
+}
+
+
+        @keyframes gradient {
+	0% {
+		background-position: 0% 0%;
+	}
+
+	100% {
+		background-position: 400% 0%;
+	}
+}

@@ -1,0 +1,133 @@
+    :root{
+        --col: 0deg;
+        --sat: 100%;
+
+    }
+    body{
+                transition: all 0s;
+
+      margin: 0;
+      background-color: black;
+    }
+    canvas{
+      margin: 0;
+      position: fixed;
+
+    }
+
+
+        form::before{
+        content:"";
+  position: absolute;
+  inset: -1px;
+          border-radius: 25px;
+  z-index: -1;
+        filter: blur(5px);
+      background: linear-gradient(rgba(128, 128, 128, 0.25),rgba(0, 0, 0, 0.9)) ;
+          background-size:100% 100% ;
+
+transition: all .5s;
+        }
+    form:hover::before{
+      filter: blur(20px);
+
+      background-size:200% 200% ;
+
+    }
+        @keyframes gradient {
+	0% {
+		background-position: 0% 0%;
+	}
+	50% {
+		background-position: 100% 0%;
+	}
+	100% {
+		background-position: 200% 0%;
+	}
+}
+    form{
+
+	background-color: hsl(var(--col),50%,var(--sat));
+      mix-blend-mode: screen;
+      position: absolute;
+      z-index: 1;
+      backdrop-filter:blur(5px) ;
+      border-radius: 25px;
+      top:50%;
+      left:50%;
+      transform: translate(-50%,-50%);
+        box-shadow:  0 0 10px rgba(255, 255, 255, 0.1);
+            padding: 30px 300px 30px 300px;
+    }
+
+input{
+	background-color: transparent;
+font-size: 20px;
+      position: absolute;
+      border-radius: 25px;
+      top:50%;
+      left:50%;
+      transform: translate(-50%,-50%);
+  width: 600px;
+  height: 60px;
+    padding: 30px;
+    border:0;outline:none;
+  color: white;
+  text-shadow: white 0 0 5px ;
+    }
+input:focus {outline:rgba(255, 255, 255, .5) solid 1px;!important;
+}
+
+::placeholder {
+  color: white;
+filter:brightness(2000%);  opacity: 1;
+}
+
+.link{
+  color: white;
+    background: linear-gradient(hsl(var(--col),50%,var(--sat)),hsla(var(--col),50%,var(--sat),.1));
+  padding: 30px;
+  border-radius: 100%;
+    margin: 10px;
+  backdrop-filter: blur(10px);
+  filter: brightness(75%);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+
+transition: all .25s;
+
+}
+
+.link::after{
+
+    transform: translate(-50%,-50%);
+    content: "";
+  padding: 30px;
+    position: absolute;
+    background-image: url("https://www.google.com/s2/favicons?sz=64&domain_url=youtube.com");
+  background-size: 50%;
+  background-repeat: no-repeat;
+  background-position: 50%;
+    z-index: 10;
+
+}
+.link:hover{
+    filter: brightness(100%);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.38)
+,0 0 20px rgba(0, 0, 0, 0.75);
+
+}
+.flex{
+
+    align-items: flex-start;
+    position: absolute;
+  z-index: 1;
+        top:62.5%;
+display: flex;
+      left:50%;
+    width: 240px;
+    flex-wrap: wrap;
+      transform: translate(-50%,-50%);
+justify-content: center;
+    height: 150px;
+
+}
